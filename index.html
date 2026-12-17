@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phòng tập nhạc Nốt Trầm</title>
+  </head>
+  <body>
+    <header>
+      <p>Phòng tập nhạc Nốt Trầm</p>
+      <nav>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li><a href="#dat-lich">Đặt lịch tập</a></li>
+          <li><a href="#gio-mo-cua">Giờ mở cửa</a></li>
+        </ul>
+      </nav>
+    </header>
+    <p>
+      <h1 id="dat-lich">Đặt lịch tập</h1>
+      <p>Mỗi ca tập dài 2 giờ. Ban nhạc đến muộn quá 15 phút thì ca được nhường cho nhóm khác.</p>
+      <p>
+       
+       <p> <label for="ten">:Họ và tên người đặt <input type="text" id="ten" name="ten" required></label></p> 
+       <p> <lable for="so-dien-thoai">Số điện thoại <input type="number" id="so-dien-thoai" name="so-dien-thoai" required></lable></p>  
+        <p><lable for="ngay-tap">Ngày tập <input type="date" id="ngay-tap" name="ngay-tap" required></lable></p>
+        <p><lable for="ca-tap">Ca tập <select id="ca-tap" name="ca-tap" required>
+          <option value="">--Chọn ca tập--</option>
+          <option value="sang">Sáng (8:00 - 10:00)</option>
+          <option value="trua">Trưa (10:00 - 12:00)</option>
+          <option value="chieu">Chiều (14:00 - 16:00)</option>
+          <option value="toi">Tối (18:00 - 20:00)</option>
+        </select></lable></p>
+        <p><lable for="so-người">Số thành viên <input type="number" id="so-người" name="so-người" required></lable></p>
+        <p>Cần mượn
+          <label for="dan-phim">Dàn phím <input type="checkbox" id="dan-phim" name="dan-phim"></label>
+          <label for="bo-trong">Bộ trống <input type="checkbox" id="bo-trong" name="bo-trong"></label>
+        </p>
+        <p>
+          <button type="submit">Gửi đặt lịch</button> <button type="reset">Nhập lại</button>
+        </p>
+      </p>
+    </main>
+    <div class="sidebar">
+      <h2>Nội quy phòng tập</h2>
+      <p>
+        <ul>
+          <li>Không mang đồ ăn vào phòng.</li>
+          <li>Tắt bộ khuếch đại trước khi rút dây.</li>
+          <li>Trả phòng đúng giờ cho nhóm sau.</li>
+        </ul>
+      </p>
+    </div>
+    <footer>
+      <p id="gio-mo-cua">Phòng mở từ 8 giờ đến 21 giờ, trừ chiều Chủ nhật.</p>
+    </footer>
+  </body>
+</html>
